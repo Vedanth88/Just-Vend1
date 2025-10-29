@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 SimpleSpend – (Full-Stack MERN)
 
-## Getting Started
+A **Zepto-style grocery web app** built with the **MERN stack** (MongoDB, Express, React, Node.js).  
+It supports **Add to Cart**, **Favorites**, **Address Management**, and **Search** — delivering a smooth and fast shopping experience, just like Zepto 🚀
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🌟 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🧾 User Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- 👤 **User Authentication
+  ** (Signup/Login using JWT)
+- ❤️ **Add to Favorites** — save your liked products for later
+- 🛒 **Cart System** — add/remove/update quantities
+- 📦 **Multiple Addresses** — manage delivery addresses (Home, Work, etc.)
+- 🔍 **Smart Search Bar** — instantly find products by name/category
+- 💳 **Mock Payment** integration for testing checkout flow
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🏪 Admin / Backend Features
 
-## Learn More
+- 📤 Dynamic **Product Seeding** from MongoDB
+- 🌍 Hosted MongoDB Atlas connection
+- 📡 RESTful APIs for:
+  - `/api/products`
+  - `/api/cart`
+  - `/api/signup`, `/api/login`
+  - `/api/address`
+  - `/api/search`
+- 🧠 JWT-based authentication & password hashing with **bcrypt**
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ⚙️ Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Frontend
 
-## Deploy on Vercel
+- **React.js** with Hooks & Context API
+- **Axios** for API calls
+- **Tailwind CSS / Custom CSS** for UI styling
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Backend
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Node.js + Express.js**
+- **MongoDB Atlas** for cloud database
+- **Mongoose** for data modeling
+- **dotenv** for environment config
+- **bcryptjs + jsonwebtoken** for secure login
+
+---
+
+## 🗂️ Folder Structure
